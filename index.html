@@ -7,11 +7,11 @@
 <meta name="description" content="Aliya Beauty Studio, Актобе: маникюр, педикюр, эпиляция, стрижки и барбер, окрашивание, массаж. Онлайн-запись по WhatsApp.">
 <meta name="theme-color" content="#f6f4f1">
 <link rel="icon" href="img/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" href="fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <style>
-@font-face{font-family:"SF Pro Display";src:local("SF Pro Display"),local("SFProDisplay-Regular"),url(fonts/SF-Pro-Display-Regular.otf) format("opentype");font-weight:400;font-display:swap}
-@font-face{font-family:"SF Pro Display";src:local("SF Pro Display Medium"),local("SFProDisplay-Medium"),url(fonts/SF-Pro-Display-Medium.otf) format("opentype");font-weight:500;font-display:swap}
-@font-face{font-family:"SF Pro Display";src:local("SF Pro Display Semibold"),local("SFProDisplay-Semibold"),url(fonts/SF-Pro-Display-Semibold.otf) format("opentype");font-weight:600;font-display:swap}
 @font-face{font-family:"Great Vibes";src:local("Great Vibes"),local("GreatVibes-Regular"),url(fonts/GreatVibes-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 
 :root{
@@ -21,7 +21,7 @@
   --grad-v:linear-gradient(160deg,#e9cf9c 0%,#cfa86a 55%,#b88d4f 100%);
   --shadow:0 14px 34px -16px rgba(96,72,40,.28);
   --shadow-s:0 8px 20px -14px rgba(96,72,40,.35);
-  --sf:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --sf:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   --gv:"Great Vibes",cursive;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -33,7 +33,7 @@ a{color:inherit;text-decoration:none}
 section{padding:56px 20px 8px;position:relative}
 section.alt{background:linear-gradient(180deg,#fff 0%,#f7f6f4 100%)}
 
-/* Заголовки как в референсе: золотое слово (Great Vibes) + тёмное (SF Pro) */
+/* Заголовки как в референсе: золотое слово (Great Vibes) + тёмное (Inter Tight) */
 .h{text-align:center;font-weight:600;font-size:26px;line-height:1.05;letter-spacing:-.3px}
 .h .s{display:block;font-family:var(--gv);font-weight:400;font-size:50px;line-height:.95;letter-spacing:0;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 6px 4px}
 .sub{text-align:center;color:var(--muted);font-size:13px;margin:10px auto 26px;max-width:310px}
