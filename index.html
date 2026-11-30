@@ -168,6 +168,13 @@ section.alt{background:linear-gradient(180deg,#fff 0%,#f7f6f4 100%)}
 .phone .screen img{width:100%;height:100%;object-fit:cover;object-position:top}
 .phone .frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .phone .ph-empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--gold-dark);font-size:11px;line-height:1.4}
+.ig-grid a em{position:absolute;left:6px;right:6px;bottom:6px;font-style:normal;font-size:9.5px;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);line-height:1.2}
+.ig-grid a:not(.mid):after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.45));pointer-events:none}
+.ig-grid a em{z-index:1}
+.contact .map{background:#eee}
+.contact .map .facade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.contact .map:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.25))}
+.contact .pin{position:relative;z-index:2}
 /* Great Vibes: запас под завитки, чтобы золотая заливка не обрезала буквы */
 .h .s,.hero h1 .s,.svc-stage .title strong{padding:.3em .3em .18em;margin:-.3em -.3em -.18em;overflow:visible}
 .step em{padding:.3em .2em .1em .3em;right:4px;bottom:0}
@@ -299,9 +306,9 @@ footer p{font-size:11px;color:var(--muted);margin-top:14px}
       <p>Под одной крышей всё, что нужно для красоты: ногтевой сервис, эпиляция, женские, мужские и детские стрижки, окрашивание и уход за волосами, брови и массаж.</p>
       <p>Каждую процедуру подбираем под вас, работаем на профессиональных материалах и строго соблюдаем стерильность.</p>
       <div class="thumbs">
-        <img src="img/nails.jpg" alt="">
-        <img src="img/massage.jpg" alt="">
-        <img src="img/ff-jars.jpg" alt="">
+        <img src="img/ig-interior.jpg" alt="Интерьер салона" style="object-position:50% 60%">
+        <img src="img/ig-master.jpg" alt="Мастер за работой" style="object-position:50% 35%">
+        <img src="img/ig-wash.jpg" alt="Уход за волосами" style="object-position:50% 40%">
       </div>
     </div>
     <div class="center"><a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться на приём</a></div>
@@ -328,10 +335,10 @@ footer p{font-size:11px;color:var(--muted);margin-top:14px}
     <h2 class="h"><span class="s">Этапы</span>нашей работы</h2>
     <p class="sub">Всего четыре шага до вашего визита</p>
     <div class="steps">
-      <div class="step"><img src="img/smile.jpg" alt="" style="object-position:50% 18%"><div><b>Запись в WhatsApp</b><p>Выберите услугу и удобное время</p></div><em>01</em></div>
-      <div class="step"><img src="img/hair.jpg" alt="" style="object-position:50% 15%"><div><b>Консультация</b><p>Подберём технику и материалы</p></div><em>02</em></div>
-      <div class="step"><img src="img/nails.jpg" alt="" style="object-position:50% 60%"><div><b>Процедура</b><p>Мастер работает, вы отдыхаете</p></div><em>03</em></div>
-      <div class="step"><img src="img/neck.jpg" alt="" style="object-position:50% 18%"><div><b>Результат</b><p>Советы по уходу и следующая запись</p></div><em>04</em></div>
+      <div class="step"><img src="img/ig-reception.jpg" alt="" style="object-position:50% 35%"><div><b>Запись в WhatsApp</b><p>Выберите услугу и удобное время</p></div><em>01</em></div>
+      <div class="step"><img src="img/ig-master.jpg" alt="" style="object-position:50% 25%"><div><b>Консультация</b><p>Подберём технику и материалы</p></div><em>02</em></div>
+      <div class="step"><img src="img/ig-wash.jpg" alt="" style="object-position:50% 40%"><div><b>Процедура</b><p>Мастер работает, вы отдыхаете</p></div><em>03</em></div>
+      <div class="step"><img src="img/ig-brunette.jpg" alt="" style="object-position:50% 25%"><div><b>Результат</b><p>Советы по уходу и следующая запись</p></div><em>04</em></div>
     </div>
     <div class="center steps-cta"><a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться</a></div>
   </section>
@@ -442,15 +449,15 @@ footer p{font-size:11px;color:var(--muted);margin-top:14px}
     <p class="sub">Работы мастеров, акции и свободные окошки</p>
     <div class="ig-wrap">
       <div class="ig-grid">
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/hero.jpg" alt="" style="object-position:50% 20%"></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/nails.jpg" alt=""></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/hair.jpg" alt="" style="object-position:50% 20%"></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/barber.jpg" alt=""></a>
+        <a href="https://www.instagram.com/reel/DShCCq5iPrU/" target="_blank" rel="noopener"><img src="img/ig-lilac.jpg" alt="Окрашивание" loading="lazy" style="object-position:50% 30%"><em>Окрашивание</em></a>
+        <a href="https://www.instagram.com/reel/DSelSCYCNtO/" target="_blank" rel="noopener"><img src="img/ig-updo.jpg" alt="Причёска" loading="lazy" style="object-position:50% 30%"><em>Причёска</em></a>
+        <a href="https://www.instagram.com/reel/DSWkr41iBDq/" target="_blank" rel="noopener"><img src="img/ig-makeup.jpg" alt="Макияж" loading="lazy" style="object-position:50% 30%"><em>Макияж</em></a>
+        <a href="https://www.instagram.com/reel/DSUdwBuiCzS/" target="_blank" rel="noopener"><img src="img/ig-bob.jpg" alt="Сложное окрашивание" loading="lazy" style="object-position:50% 30%"><em>Сложное окрашивание</em></a>
         <a class="mid" href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><div><b>Наши работы<br>в Instagram</b><span>Подписаться</span></div></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/massage.jpg" alt=""></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/smile.jpg" alt="" style="object-position:50% 20%"></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/ff-jars.jpg" alt=""></a>
-        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/men.jpg" alt="" style="object-position:50% 20%"></a>
+        <a href="https://www.instagram.com/reel/DSMP0W7CLwo/" target="_blank" rel="noopener"><img src="img/ig-blonde.jpg" alt="Окрашивание" loading="lazy" style="object-position:50% 30%"><em>Окрашивание</em></a>
+        <a href="https://www.instagram.com/reel/DSHtC4lCBn5/" target="_blank" rel="noopener"><img src="img/ig-brunette.jpg" alt="Укладка" loading="lazy" style="object-position:50% 30%"><em>Укладка</em></a>
+        <a href="https://www.instagram.com/reel/DeOeoTCowci/" target="_blank" rel="noopener"><img src="img/ig-stone.jpg" alt="Stone-терапия" loading="lazy" style="object-position:50% 30%"><em>Stone-терапия</em></a>
+        <a href="https://www.instagram.com/reel/DVAjIZeCCZ9/" target="_blank" rel="noopener"><img src="img/ig-barber.jpg" alt="Барбер" loading="lazy" style="object-position:50% 30%"><em>Барбер</em></a>
       </div>
     </div>
   </section>
@@ -460,11 +467,14 @@ footer p{font-size:11px;color:var(--muted);margin-top:14px}
     <h2 class="h"><span class="s">Отзывы</span>наших клиентов</h2>
     <p class="sub">Листайте, чтобы посмотреть все отзывы</p>
     <div class="rev" id="rev">
-      <div class="phone"><div class="screen"><img src="img/review-1.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
-      <div class="phone"><div class="screen"><img src="img/review-2.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
-      <div class="phone"><div class="screen"><img src="img/review-3.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
-      <div class="phone"><div class="screen"><img src="img/review-4.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
-      <div class="phone"><div class="screen"><img src="img/review-5.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-1.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-2.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-3.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-4.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-5.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-6.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-7.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-8.jpg" alt="Отзыв клиентки салона" loading="lazy"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
     </div>
     <div class="dots" id="dots"></div>
     <div class="center"><a class="btn ghost" href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener">Все отзывы в Instagram</a></div>
@@ -491,7 +501,7 @@ footer p{font-size:11px;color:var(--muted);margin-top:14px}
     <h2 class="h">Остались вопросы?<span class="s">Приходите в гости</span></h2>
     <p class="sub">Будем рады видеть вас в Aliya Beauty Studio</p>
     <div class="contact">
-      <div class="map"><div class="pin"><img src="img/logo-mark.svg" alt=""></div></div>
+      <div class="map"><img class="facade" src="img/ig-facade.jpg" alt="Фасад салона Aliya"><div class="pin"><img src="img/logo-mark.svg" alt=""></div></div>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>г. Актобе</b><span><!-- АДРЕС: впишите улицу и дом -->Точный адрес уточняйте в WhatsApp</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Ежедневно 10:00 – 19:00</b><span>Без выходных</span></div></li>
