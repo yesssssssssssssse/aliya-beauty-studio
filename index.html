@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aliya Beauty Studio — Актобе</title>
+<meta name="description" content="Aliya Beauty Studio, Актобе: маникюр, педикюр, эпиляция, стрижки и барбер, окрашивание, массаж. Онлайн-запись по WhatsApp.">
+<meta name="theme-color" content="#f6f4f1">
+<link rel="icon" href="img/logo-mark.svg">
+<link rel="preload" href="fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"SF Pro Display";src:local("SF Pro Display"),local("SFProDisplay-Regular"),url(fonts/SF-Pro-Display-Regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"SF Pro Display";src:local("SF Pro Display Medium"),local("SFProDisplay-Medium"),url(fonts/SF-Pro-Display-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"SF Pro Display";src:local("SF Pro Display Semibold"),local("SFProDisplay-Semibold"),url(fonts/SF-Pro-Display-Semibold.otf) format("opentype");font-weight:600;font-display:swap}
+@font-face{font-family:"Great Vibes";src:local("Great Vibes"),local("GreatVibes-Regular"),url(fonts/GreatVibes-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+
+:root{
+  --bg:#efedea; --page:#f7f6f4; --card:#ffffff; --ink:#26221f; --muted:#8d867f; --line:#ebe6df;
+  --gold:#c19a5b; --gold-2:#ead1a0; --gold-dark:#a37c41;
+  --grad:linear-gradient(100deg,#c79f62 0%,#f1dcae 50%,#c99e5e 100%);
+  --grad-v:linear-gradient(160deg,#e9cf9c 0%,#cfa86a 55%,#b88d4f 100%);
+  --shadow:0 14px 34px -16px rgba(96,72,40,.28);
+  --shadow-s:0 8px 20px -14px rgba(96,72,40,.35);
+  --sf:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --gv:"Great Vibes",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sf);color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.page{max-width:480px;margin:0 auto;background:var(--page);min-height:100vh;overflow:hidden;position:relative;box-shadow:0 0 70px rgba(60,40,20,.08)}
+section{padding:56px 20px 8px;position:relative}
+section.alt{background:linear-gradient(180deg,#fff 0%,#f7f6f4 100%)}
+
+/* Заголовки как в референсе: золотое слово (Great Vibes) + тёмное (SF Pro) */
+.h{text-align:center;font-weight:600;font-size:26px;line-height:1.05;letter-spacing:-.3px}
+.h .s{display:block;font-family:var(--gv);font-weight:400;font-size:50px;line-height:.95;letter-spacing:0;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 6px 4px}
+.sub{text-align:center;color:var(--muted);font-size:13px;margin:10px auto 26px;max-width:310px}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:17px 22px;border-radius:999px;background:var(--grad);color:#5b4120;font-weight:600;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;box-shadow:0 14px 26px -12px rgba(176,130,60,.7),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .2s;border:0;cursor:pointer}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:var(--shadow-s);border:1px solid var(--line)}
+.center{display:flex;justify-content:center;margin:26px 0 4px}
+.center .btn{max-width:290px}
+
+/* Логотип: знак + надпись, строго по центру */
+.logo{display:flex;flex-direction:column;align-items:center;gap:6px}
+.logo img{height:46px;width:auto}
+.logo span{font-size:8.5px;letter-spacing:4.2px;padding-left:4.2px;text-transform:uppercase;font-weight:500;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+
+/* ===== HERO ===== */
+.hero{position:relative;padding:18px 20px 0;background:
+  radial-gradient(120% 60% at 90% 30%,#fff 0%,rgba(255,255,255,0) 60%),
+  linear-gradient(180deg,#f2efeb 0%,#f7f6f4 100%)}
+.topbar{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:3}
+.topbar .info{font-size:10.5px;line-height:1.35;color:var(--muted)}
+.topbar .info b{display:block;color:var(--ink);font-weight:600;font-size:11.5px}
+.topbar .info.r{text-align:right}
+.topbar .logo img{height:40px}
+.topbar .logo span{font-size:7px;letter-spacing:3.2px;padding-left:3.2px}
+.hero h1{position:relative;z-index:3;margin-top:28px;font-size:27px;font-weight:600;line-height:1.12;letter-spacing:-.4px}
+.hero h1 .s{font-family:var(--gv);font-weight:400;font-size:46px;line-height:.9;letter-spacing:0;display:block;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.hero p.lead{position:relative;z-index:3;margin-top:12px;color:var(--muted);font-size:12.5px;max-width:200px}
+.hero-stage{position:relative;height:470px;margin:-150px -20px 0}
+.hero-stage .circle{position:absolute;right:-60px;top:70px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6e6c4 0%,#dcbb82 55%,#c39a5c 100%);opacity:.9}
+.hero-stage .ring{position:absolute;right:-90px;top:40px;width:400px;height:400px;border-radius:50%;border:1px solid rgba(193,154,91,.35)}
+.hero-stage .woman{position:absolute;right:-40px;bottom:0;height:450px;width:auto;filter:drop-shadow(0 20px 30px rgba(90,60,25,.18))}
+.hero-stage .prop{position:absolute;left:-10px;bottom:0;width:190px;mix-blend-mode:multiply;opacity:.95}
+.hero-cta{position:relative;z-index:4;margin-top:-64px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;position:relative;z-index:4}
+.mini div{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:16px;padding:12px;box-shadow:var(--shadow-s);display:flex;gap:10px;align-items:center;font-size:10.5px;line-height:1.3;color:var(--muted)}
+.mini b{display:block;color:var(--ink);font-size:11.5px;font-weight:600}
+.mini i{width:32px;height:32px;border-radius:50%;background:var(--grad-v);flex:none;display:grid;place-items:center;color:#fff;font-style:normal}
+.mini i svg{width:15px;height:15px}
+
+/* ===== ССЫЛКИ ===== */
+.links{display:grid;gap:10px;padding-top:30px}
+.link{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:12px 14px;box-shadow:var(--shadow-s);border:1px solid #f1ede7;transition:transform .2s}
+.link:active{transform:scale(.985)}
+.link .ic{width:42px;height:42px;border-radius:50%;background:var(--grad-v);display:grid;place-items:center;flex:none;color:#fff}
+.link .ic svg{width:19px;height:19px}
+.link b{display:block;font-weight:600;font-size:14px}
+.link span{color:var(--muted);font-size:11.5px}
+.link .arr{margin-left:auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold);font-style:normal}
+
+/* ===== О САЛОНЕ ===== */
+.about{position:relative}
+.about .woman-wrap{position:relative;height:330px;margin:0 -20px}
+.about .woman-wrap .circle{position:absolute;left:50%;top:30px;transform:translateX(-50%);width:270px;height:270px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px var(--line),0 30px 60px -30px rgba(96,72,40,.35)}
+.about .woman-wrap img.w{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:330px}
+.about .woman-wrap img.p{position:absolute;right:-6px;bottom:6px;width:130px;mix-blend-mode:multiply}
+.about .card{background:#fff;border-radius:22px;padding:22px 20px;box-shadow:var(--shadow);margin-top:-30px;position:relative}
+.about .card p{color:#625a52;font-size:13.5px;margin-bottom:10px}
+.about .card p:last-of-type{margin-bottom:0}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+
+/* ===== ПРЕИМУЩЕСТВА ===== */
+.adv-stage{position:relative;height:300px}
+.adv-stage .arch{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:230px;height:270px;border-radius:115px 115px 0 0;background:var(--grad-v)}
+.adv-stage img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:300px;filter:drop-shadow(0 14px 18px rgba(90,60,25,.2))}
+.adv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-56px;position:relative}
+.adv .c{background:rgba(255,255,255,.96);border-radius:16px;padding:14px 13px;box-shadow:var(--shadow)}
+.adv .ic{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-2);display:grid;place-items:center;color:var(--gold-dark);margin-bottom:9px;background:#fdf8ee}
+.adv .ic svg{width:16px;height:16px}
+.adv b{font-size:12.5px;display:block;margin-bottom:3px;font-weight:600}
+.adv p{font-size:11.5px;color:var(--muted);line-height:1.4}
+
+/* ===== ЭТАПЫ ===== */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.step{background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.step:nth-child(even){transform:translateY(22px)}
+.step img{width:100%;height:120px;object-fit:cover}
+.step div{padding:11px 12px 34px}
+.step b{font-size:12px;display:block;margin-bottom:3px;font-weight:600;line-height:1.3}
+.step p{font-size:11px;color:var(--muted);line-height:1.4}
+.step em{position:absolute;right:10px;bottom:6px;font-style:normal;font-family:var(--gv);font-size:30px;line-height:1;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:3px}
+.steps-cta{margin-top:44px}
+
+/* ===== УСЛУГИ И ЦЕНЫ ===== */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 16px;margin:0 -20px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 16px;font:500 12px var(--sf);cursor:pointer;box-shadow:var(--shadow-s);transition:.25s}
+.tab[aria-selected=true]{background:var(--grad);color:#5b4120;border-color:transparent;font-weight:600}
+.svc{position:relative}
+.svc-stage{position:relative;height:260px;margin:0 -20px}
+.svc-stage .circle{position:absolute;right:10px;top:10px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7e9cc 0%,#ddbd86 60%,#c49b5d 100%)}
+.svc-stage .woman{position:absolute;right:-6px;bottom:0;height:270px;width:auto;opacity:0;transform:translateX(24px);transition:opacity .45s,transform .45s;filter:drop-shadow(0 16px 20px rgba(90,60,25,.2))}
+.svc-stage .woman.on{opacity:1;transform:none}
+.svc-stage .title{position:absolute;left:20px;top:44px;z-index:2;max-width:170px}
+.svc-stage .title small{display:block;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark);font-weight:600;margin-bottom:2px}
+.svc-stage .title strong{display:block;font-family:var(--gv);font-weight:400;font-size:54px;line-height:.95;background:var(--grad-v);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 4px 6px 0}
+.svc-stage .title span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.price-card{background:#fff;border-radius:22px;box-shadow:var(--shadow);position:relative;z-index:3;margin-top:-34px;padding:6px 18px 8px}
+.plist{list-style:none}
+.plist li{display:flex;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #f1ece5}
+.plist li:last-child{border:0}
+.plist li:before{content:"✦";color:var(--gold);font-size:11px;flex:none}
+.plist .n{flex:1;font-size:12.5px;font-weight:500;line-height:1.3;text-transform:uppercase;letter-spacing:.2px}
+.plist .n small{display:block;color:var(--muted);font-weight:400;font-size:10.5px;text-transform:none;letter-spacing:0;margin-top:1px}
+.plist .p{font-weight:600;font-size:14px;white-space:nowrap;color:var(--ink)}
+.plist .p i{font-style:normal;color:var(--muted);font-weight:400;font-size:11px;margin-right:2px}
+.panel[hidden]{display:none}
+.panel{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.price-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0 10px;border-top:1px dashed var(--line);margin-top:2px}
+.price-foot span{font-size:11px;color:var(--muted);line-height:1.35}
+.price-foot .btn{width:auto;padding:13px 18px;font-size:11px;flex:none}
+
+/* ===== INSTAGRAM ===== */
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ig-grid a{aspect-ratio:1;overflow:hidden;border-radius:12px;position:relative;background:#eee}
+.ig-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.ig-grid a:hover img{transform:scale(1.06)}
+.ig-grid .mid{background:rgba(255,255,255,.95);display:grid;place-items:center;text-align:center;padding:8px;box-shadow:var(--shadow-s)}
+.ig-grid .mid b{font-size:11px;font-weight:600;line-height:1.25}
+.ig-grid .mid span{display:inline-block;margin-top:7px;background:var(--grad);border-radius:999px;font-size:8.5px;padding:6px 9px;letter-spacing:.8px;text-transform:uppercase;color:#5b4120;font-weight:600}
+.ig-wrap{position:relative}
+.ig-wrap .prop{position:absolute;left:-28px;bottom:-30px;width:120px;mix-blend-mode:multiply;z-index:2;pointer-events:none}
+
+/* ===== ОТЗЫВЫ ===== */
+.rev{display:flex;gap:14px;overflow-x:auto;margin:0 -20px;padding:8px 20px 20px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rev::-webkit-scrollbar{display:none}
+.phone{flex:none;width:210px;aspect-ratio:294/610;position:relative;scroll-snap-align:center;filter:drop-shadow(0 18px 22px rgba(70,50,25,.22))}
+.phone .screen{position:absolute;left:4.76%;top:2.3%;width:90.5%;height:95.4%;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#fbf6ee,#f1e6d3)}
+.phone .screen img{width:100%;height:100%;object-fit:cover;object-position:top}
+.phone .frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.phone .ph-empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--gold-dark);font-size:11px;line-height:1.4}
+.phone .ph-empty b{display:block;font-family:var(--gv);font-weight:400;font-size:30px;color:var(--gold);margin-bottom:4px}
+.dots{display:flex;justify-content:center;gap:6px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#ddd5ca;transition:.25s}
+.dots i.on{width:20px;border-radius:4px;background:var(--gold)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:10px}
+.faq details{background:#fff;border-radius:14px;box-shadow:var(--shadow-s)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 48px 16px 16px;font-weight:500;font-size:13px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:translateY(-70%) rotate(45deg);transition:transform .25s}
+.faq details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 16px 16px;color:var(--muted);font-size:12.5px}
+
+/* ===== КОНТАКТЫ ===== */
+.contact{background:#fff;border-radius:22px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.contact .map{height:180px;position:relative;background:
+  linear-gradient(90deg,transparent 47%,#ece7df 47%,#ece7df 53%,transparent 53%) 0 0/90px 90px,
+  linear-gradient(0deg,transparent 47%,#ece7df 47%,#ece7df 53%,transparent 53%) 0 0/90px 90px,
+  linear-gradient(32deg,transparent 48.5%,#e3d8c4 48.5%,#e3d8c4 52%,transparent 52%),
+  #f6f4f0;display:grid;place-items:center}
+.contact .pin{width:62px;height:62px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--grad-v);display:grid;place-items:center;box-shadow:0 14px 22px -8px rgba(150,100,40,.6)}
+.contact .pin img{width:34px;transform:rotate(45deg);filter:brightness(0) invert(1)}
+.contact ul{list-style:none;padding:8px 18px 4px}
+.contact li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #f1ece5;font-size:13px}
+.contact li:last-child{border:0}
+.contact li svg{width:18px;height:18px;color:var(--gold);flex:none;margin-top:1px}
+.contact li b{font-weight:600}
+.contact li span{color:var(--muted);display:block;font-size:11px}
+.contact .acts{display:grid;gap:10px;padding:6px 18px 20px}
+
+footer{text-align:center;padding:44px 20px 110px}
+footer .logo img{height:54px}
+footer .logo span{font-size:9.5px}
+footer p{font-size:11px;color:var(--muted);margin-top:14px}
+
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));width:calc(min(480px,100%) - 32px);z-index:20;transition:transform .3s,opacity .3s}
+.sticky.hide{transform:translate(-50%,140%);opacity:0}
+
+/* мягкие края у вырезанных фото, где кадр обрезан рамкой */
+.hero-stage .woman,.svc-stage .woman,.adv-stage img,.about .woman-wrap img.w{
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 100%),linear-gradient(0deg,transparent 0,#000 14%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,#000 16%,#000 100%),linear-gradient(0deg,transparent 0,#000 14%);
+  mask-composite:intersect}
+.adv-stage img,.about .woman-wrap img.w{
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 16%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 16%)}
+.sakura{position:absolute;pointer-events:none;mix-blend-mode:multiply;z-index:1}
+.sakura.tr{top:-38px;right:-70px;width:230px;transform:rotate(8deg)}
+.sakura.bl{left:-80px;bottom:-40px;width:210px;transform:scaleX(-1) rotate(-12deg);opacity:.9}
+.topbar{z-index:3}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:360px){.hero h1{font-size:24px}.hero h1 .s{font-size:40px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+  <header class="hero">
+    <img class="sakura tr" src="img/ff-branch.jpg" alt="">
+    <div class="topbar">
+      <div class="info"><b>г. Актобе</b>10:00 – 19:00</div>
+      <a class="logo" href="#"><img src="img/logo-mark.svg" alt="SA"><span>Aliya Beauty Studio</span></a>
+      <div class="info r"><b><a href="tel:+77052176272">+7 705 217 62 72</a></b>WhatsApp</div>
+    </div>
+
+    <h1><span class="s">Beauty-услуги</span>в центре Актобе<br>с заботой о вас</h1>
+    <p class="lead">Маникюр, эпиляция, стрижки, окрашивание и массаж в одном салоне</p>
+
+    <div class="hero-stage">
+      <div class="ring"></div>
+      <div class="circle"></div>
+      <img class="prop" src="img/flatlay.jpg" alt="">
+      <img class="woman" src="img/cut-hero.webp" alt="Клиентка Aliya Beauty Studio">
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться в Aliya Beauty Studio">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Записаться онлайн
+      </a>
+      <div class="mini">
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></i><span><b>Стерильно</b>и безопасно</span></div>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l3 6-9 12L3 9l3-6Z"/></svg></i><span><b>Весь спектр</b>beauty-услуг</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== КНОПКИ-ССЫЛКИ ===== -->
+  <section class="links" style="padding-top:28px">
+    <a class="link js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12Z"/></svg></span>
+      <div><b>Онлайн-запись</b><span>Ответим в WhatsApp</span></div><i class="arr">›</i>
+    </a>
+    <a class="link" href="#prices">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+      <div><b>Услуги и цены</b><span>5 направлений</span></div><i class="arr">›</i>
+    </a>
+    <a class="link" href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span>
+      <div><b>Instagram</b><span>@salon.aliya.aktobe</span></div><i class="arr">›</i>
+    </a>
+    <a class="link" href="#reviews">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z"/></svg></span>
+      <div><b>Отзывы</b><span>Что говорят клиентки</span></div><i class="arr">›</i>
+    </a>
+    <a class="link" href="#contacts">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      <div><b>Как нас найти</b><span>Адрес и график</span></div><i class="arr">›</i>
+    </a>
+  </section>
+
+  <!-- ===== О САЛОНЕ ===== -->
+  <section class="about reveal">
+    <h2 class="h"><span class="s">Салон красоты</span>«Aliya Beauty Studio»</h2>
+    <p class="sub">Профессиональный уход и индивидуальный подход к каждой клиентке</p>
+    <div class="woman-wrap">
+      <div class="circle"></div>
+      <img class="w" src="img/cut-towel.webp" alt="">
+    </div>
+    <div class="card">
+      <p>Под одной крышей всё, что нужно для красоты: ногтевой сервис, эпиляция, женские, мужские и детские стрижки, окрашивание и уход за волосами, брови и массаж.</p>
+      <p>Каждую процедуру подбираем под вас, работаем на профессиональных материалах и строго соблюдаем стерильность.</p>
+      <div class="thumbs">
+        <img src="img/nails.jpg" alt="">
+        <img src="img/massage.jpg" alt="">
+        <img src="img/ff-jars.jpg" alt="">
+      </div>
+    </div>
+    <div class="center"><a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться на приём</a></div>
+  </section>
+
+  <!-- ===== ПРЕИМУЩЕСТВА ===== -->
+  <section class="alt reveal">
+    <h2 class="h"><span class="s">Преимущества</span>наших услуг</h2>
+    <p class="sub">Почему клиентки возвращаются к нам снова</p>
+    <div class="adv-stage">
+      <div class="arch"></div>
+      <img src="img/cut-chin.webp" alt="">
+    </div>
+    <div class="adv">
+      <div class="c"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><b>Индивидуальный подход</b><p>Слушаем пожелания и подбираем процедуру под вас</p></div>
+      <div class="c"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l3 6-9 12L3 9l3-6Z"/><path d="M3 9h18"/></svg></span><b>Весь спектр услуг</b><p>Ногти, волосы, брови, эпиляция и массаж</p></div>
+      <div class="c"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Стерильность</b><p>Обработка инструментов после каждого клиента</p></div>
+      <div class="c"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Без выходных</b><p>Ежедневно с 10:00 до 19:00</p></div>
+    </div>
+  </section>
+
+  <!-- ===== ЭТАПЫ ===== -->
+  <section class="reveal">
+    <h2 class="h"><span class="s">Этапы</span>нашей работы</h2>
+    <p class="sub">Всего четыре шага до вашего визита</p>
+    <div class="steps">
+      <div class="step"><img src="img/smile.jpg" alt="" style="object-position:50% 18%"><div><b>Запись в WhatsApp</b><p>Выберите услугу и удобное время</p></div><em>01</em></div>
+      <div class="step"><img src="img/hair.jpg" alt="" style="object-position:50% 15%"><div><b>Консультация</b><p>Подберём технику и материалы</p></div><em>02</em></div>
+      <div class="step"><img src="img/nails.jpg" alt="" style="object-position:50% 60%"><div><b>Процедура</b><p>Мастер работает, вы отдыхаете</p></div><em>03</em></div>
+      <div class="step"><img src="img/neck.jpg" alt="" style="object-position:50% 18%"><div><b>Результат</b><p>Советы по уходу и следующая запись</p></div><em>04</em></div>
+    </div>
+    <div class="center steps-cta"><a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться</a></div>
+  </section>
+
+  <!-- ===== УСЛУГИ И ЦЕНЫ ===== -->
+  <section class="alt reveal" id="prices">
+    <h2 class="h"><span class="s">Стоимость</span>наших услуг</h2>
+    <p class="sub">Выберите направление: рядом появятся цены</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-t="p1">Маникюр · Педикюр</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p2">Эпиляция</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p3">Стрижки · Барбер</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p4">Окрашивание · Уход</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p5">Массаж</button>
+    </div>
+
+    <div class="svc">
+      <div class="svc-stage">
+        <div class="circle"></div>
+        <img class="woman on" data-for="p1" src="img/cut-hand.webp" alt="">
+        <img class="woman" data-for="p2" src="img/cut-towel.webp" alt="">
+        <img class="woman" data-for="p3" src="img/cut-men.webp" alt="">
+        <img class="woman" data-for="p4" src="img/cut-hair.webp" alt="">
+        <img class="woman" data-for="p5" src="img/cut-neck.webp" alt="">
+        <div class="title"><small id="svc-cat">Маникюр · Педикюр</small><strong>Price list</strong><span id="svc-count">8 услуг</span></div>
+      </div>
+
+      <div class="price-card">
+        <div class="panel" id="p1">
+          <ul class="plist">
+            <li><span class="n">Женский маникюр<small>обработка</small></span><span class="p">5 000 ₸</span></li>
+            <li><span class="n">Мужской маникюр<small>обработка</small></span><span class="p">6 000 ₸</span></li>
+            <li><span class="n">Маникюр с гель-покрытием</span><span class="p">7 000 ₸</span></li>
+            <li><span class="n">Наращивание</span><span class="p"><i>от</i>9 000 ₸</span></li>
+            <li><span class="n">Снятие</span><span class="p">2 000 ₸</span></li>
+            <li><span class="n">Женский педикюр<small>обработка</small></span><span class="p">8 000 ₸</span></li>
+            <li><span class="n">Мужской педикюр<small>обработка</small></span><span class="p">10 000 ₸</span></li>
+            <li><span class="n">Педикюр с гель-покрытием</span><span class="p">9 000 ₸</span></li>
+          </ul>
+        </div>
+        <div class="panel" id="p2" hidden>
+          <ul class="plist">
+            <li><span class="n">Глубокое бикини</span><span class="p">5 000 ₸</span></li>
+            <li><span class="n">Подмышки</span><span class="p">2 000 ₸</span></li>
+            <li><span class="n">Руки до локтя</span><span class="p">2 500 ₸</span></li>
+            <li><span class="n">Руки полностью</span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Ноги полностью</span><span class="p">6 000 ₸</span></li>
+            <li><span class="n">Ноги до колен</span><span class="p">3 000 ₸</span></li>
+            <li><span class="n">Усики</span><span class="p">1 500 ₸</span></li>
+            <li><span class="n">Лицо полностью</span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Всё тело</span><span class="p">15 000 ₸</span></li>
+          </ul>
+        </div>
+        <div class="panel" id="p3" hidden>
+          <ul class="plist">
+            <li><span class="n">Детская мужская стрижка<small>до 6 лет</small></span><span class="p">2 500 ₸</span></li>
+            <li><span class="n">Детская мужская стрижка<small>7–10 лет</small></span><span class="p">3 000 ₸</span></li>
+            <li><span class="n">Детская мужская стрижка<small>11–15 лет</small></span><span class="p">3 500 ₸</span></li>
+            <li><span class="n">Мужская стрижка</span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Лысина</span><span class="p">2 000 ₸</span></li>
+            <li><span class="n">Борода</span><span class="p">1 500–2 500 ₸</span></li>
+            <li><span class="n">Мужская покраска</span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Камуфляж бороды</span><span class="p">2 500 ₸</span></li>
+            <li><span class="n">Женская стрижка</span><span class="p"><i>от</i>4 000 ₸</span></li>
+            <li><span class="n">Чёлка</span><span class="p">2 000 ₸</span></li>
+          </ul>
+        </div>
+        <div class="panel" id="p4" hidden>
+          <ul class="plist">
+            <li><span class="n">Покраска в один тон<small>зависит от длины и структуры волос</small></span><span class="p"><i>от</i>4 000 ₸</span></li>
+            <li><span class="n">Сложное окрашивание</span><span class="p"><i>от</i>18 000 ₸</span></li>
+            <li><span class="n">Осветление маслом</span><span class="p"><i>от</i>25 000 ₸</span></li>
+            <li><span class="n">Биозавивка мужская</span><span class="p"><i>от</i>18 000 ₸</span></li>
+            <li><span class="n">Биозавивка женская</span><span class="p"><i>от</i>18 000 ₸</span></li>
+            <li><span class="n">Биозавивка детская</span><span class="p"><i>от</i>15 000 ₸</span></li>
+            <li><span class="n">Флисинг<small>прикорневой объём</small></span><span class="p"><i>от</i>20 000 ₸</span></li>
+            <li><span class="n">Коррекция бровей</span><span class="p">3 000 ₸</span></li>
+            <li><span class="n">Коррекция + покраска бровей</span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Прокол ушей<small>с учётом украшения</small></span><span class="p">4 000 ₸</span></li>
+            <li><span class="n">Укладки</span><span class="p"><i>от</i>5 000 ₸</span></li>
+            <li><span class="n">Причёски</span><span class="p"><i>от</i>6 000 ₸</span></li>
+          </ul>
+        </div>
+        <div class="panel" id="p5" hidden>
+          <ul class="plist">
+            <li><span class="n">Лечебный массаж женский<small>30 минут</small></span><span class="p">7 000 ₸</span></li>
+            <li><span class="n">Лечебный массаж мужской<small>30 минут</small></span><span class="p">8 000 ₸</span></li>
+            <li><span class="n">Лечебный массаж женский<small>1 час</small></span><span class="p">14 000 ₸</span></li>
+            <li><span class="n">Лечебный массаж мужской<small>1 час</small></span><span class="p">16 000 ₸</span></li>
+            <li><span class="n">Медовый массаж женский<small>30 минут</small></span><span class="p">7 000 ₸</span></li>
+            <li><span class="n">Медовый массаж мужской<small>30 минут</small></span><span class="p">8 000 ₸</span></li>
+            <li><span class="n">Stone-терапия женская<small>30 минут</small></span><span class="p">7 000 ₸</span></li>
+            <li><span class="n">Stone-терапия мужская<small>30 минут</small></span><span class="p">8 000 ₸</span></li>
+            <li><span class="n">Тайский массаж<small>30 минут</small></span><span class="p">10 000 ₸</span></li>
+          </ul>
+        </div>
+        <div class="price-foot">
+          <span>Точную стоимость подтвердит мастер</span>
+          <a class="btn js-wa js-price" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTAGRAM ===== -->
+  <section class="reveal">
+    <h2 class="h"><span class="s">Подпишитесь</span>на наш Instagram</h2>
+    <p class="sub">Работы мастеров, акции и свободные окошки</p>
+    <div class="ig-wrap">
+      <div class="ig-grid">
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/hero.jpg" alt="" style="object-position:50% 20%"></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/nails.jpg" alt=""></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/hair.jpg" alt="" style="object-position:50% 20%"></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/barber.jpg" alt=""></a>
+        <a class="mid" href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><div><b>Наши работы<br>в Instagram</b><span>Подписаться</span></div></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/massage.jpg" alt=""></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/smile.jpg" alt="" style="object-position:50% 20%"></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/ff-jars.jpg" alt=""></a>
+        <a href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener"><img src="img/men.jpg" alt="" style="object-position:50% 20%"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОТЗЫВЫ: скриншоты кладите в img/review-1.jpg … review-5.jpg ===== -->
+  <section class="alt reveal" id="reviews">
+    <h2 class="h"><span class="s">Отзывы</span>наших клиентов</h2>
+    <p class="sub">Листайте, чтобы посмотреть все отзывы</p>
+    <div class="rev" id="rev">
+      <div class="phone"><div class="screen"><img src="img/review-1.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-2.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-3.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-4.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+      <div class="phone"><div class="screen"><img src="img/review-5.jpg" alt="Отзыв клиента"></div><img class="frame" src="img/phone-frame.webp" alt=""></div>
+    </div>
+    <div class="dots" id="dots"></div>
+    <div class="center"><a class="btn ghost" href="https://www.instagram.com/salon.aliya.aktobe/" target="_blank" rel="noopener">Все отзывы в Instagram</a></div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="reveal">
+    <h2 class="h"><span class="s">Часто задаваемые</span>вопросы</h2>
+    <p class="sub">Не нашли ответ? Напишите нам в WhatsApp</p>
+    <div class="faq">
+      <details><summary>Как записаться на процедуру?</summary><p>Нажмите «Записаться» на этой странице. Откроется WhatsApp, где можно выбрать услугу и удобное время.</p></details>
+      <details><summary>Какой график работы салона?</summary><p>Работаем ежедневно с 10:00 до 19:00.</p></details>
+      <details><summary>Можно ли записать ребёнка?</summary><p>Да: детские стрижки (до 6 лет, 7–10 и 11–15 лет), детская биозавивка и прокол ушей.</p></details>
+      <details><summary>Почему цена указана «от»?</summary><p>Стоимость зависит от длины и структуры волос, объёма работы и материалов. Точную цену мастер назовёт на консультации.</p></details>
+      <details><summary>Как обрабатываются инструменты?</summary><p>После каждого клиента инструменты проходят дезинфекцию и стерилизацию.</p></details>
+      <details><summary>Если не успеваю прийти?</summary><p>Предупредите нас в WhatsApp заранее, и мы перенесём запись на удобное время.</p></details>
+    </div>
+    <div class="center"><a class="btn js-wa" href="#" data-msg="Здравствуйте! У меня вопрос">Задать вопрос</a></div>
+  </section>
+
+  <!-- ===== КОНТАКТЫ ===== -->
+  <section class="alt reveal" id="contacts" style="overflow:hidden">
+    <img class="sakura bl" src="img/ff-branch.jpg" alt="">
+    <h2 class="h">Остались вопросы?<span class="s">Приходите в гости</span></h2>
+    <p class="sub">Будем рады видеть вас в Aliya Beauty Studio</p>
+    <div class="contact">
+      <div class="map"><div class="pin"><img src="img/logo-mark.svg" alt=""></div></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>г. Актобе</b><span><!-- АДРЕС: впишите улицу и дом -->Точный адрес уточняйте в WhatsApp</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Ежедневно 10:00 – 19:00</b><span>Без выходных</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b><a href="tel:+77052176272">+7 705 217 62 72</a></b><span>WhatsApp и звонки</span></div></li>
+      </ul>
+      <div class="acts">
+        <a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">Записаться в WhatsApp</a>
+        <a class="btn ghost" href="https://2gis.kz/aktobe/search/Aliya%20beauty%20studio" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="logo"><img src="img/logo-mark.svg" alt="SA"><span>Aliya Beauty Studio</span></div>
+    <p>© Aliya Beauty Studio · Актобе</p>
+  </footer>
+</div>
+
+<div class="sticky hide" id="sticky">
+  <a class="btn js-wa" href="#" data-msg="Здравствуйте! Хочу записаться">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    Записаться онлайн
+  </a>
+</div>
+
+<script>
+const WA="77052176272";
+document.querySelectorAll(".js-wa").forEach(a=>{
+  a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.dataset.msg||"Здравствуйте!");
+  a.target="_blank";a.rel="noopener";
+});
+
+/* Услуги: вкладка меняет список цен и фото рядом */
+const tabs=[...document.querySelectorAll(".tab")],priceBtn=document.querySelector(".js-price");
+const women=[...document.querySelectorAll(".svc-stage .woman")];
+function plural(n){const a=n%10,b=n%100;return a===1&&b!==11?"услуга":a>=2&&a<=4&&(b<10||b>=20)?"услуги":"услуг"}
+function openTab(id){
+  tabs.forEach(t=>t.setAttribute("aria-selected",t.dataset.t===id));
+  document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!==id);
+  women.forEach(w=>w.classList.toggle("on",w.dataset.for===id));
+  const t=tabs.find(t=>t.dataset.t===id),n=document.querySelectorAll("#"+id+" li").length;
+  document.getElementById("svc-cat").textContent=t.textContent;
+  document.getElementById("svc-count").textContent=n+" "+plural(n);
+  t.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});
+  priceBtn.href="https://wa.me/"+WA+"?text="+encodeURIComponent("Здравствуйте! Хочу записаться: "+t.textContent);
+}
+tabs.forEach(t=>t.onclick=()=>openTab(t.dataset.t));
+
+/* Отзывы: заглушка, пока нет скриншота */
+document.querySelectorAll(".phone .screen img").forEach((img,i)=>{
+  const ph=()=>{img.closest(".screen").innerHTML='<div class="ph-empty"><div><b>Отзыв '+(i+1)+'</b>Добавьте скриншот<br>img/review-'+(i+1)+'.jpg</div></div>'};
+  if(img.complete&&img.naturalWidth===0)ph();else img.addEventListener("error",ph,{once:true});
+});
+const rev=document.getElementById("rev"),dots=document.getElementById("dots"),phones=[...rev.children];
+phones.forEach(()=>dots.appendChild(document.createElement("i")));
+function upd(){const c=rev.scrollLeft+rev.clientWidth/2;let best=0,d=1e9;phones.forEach((p,i)=>{const m=Math.abs(p.offsetLeft+p.offsetWidth/2-c);if(m<d){d=m;best=i}});[...dots.children].forEach((x,i)=>x.classList.toggle("on",i===best))}
+rev.addEventListener("scroll",upd,{passive:true});upd();
+
+/* Появление блоков и плавающая кнопка */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const sticky=document.getElementById("sticky"),heroBtn=document.querySelector(".hero-cta .btn"),contacts=document.getElementById("contacts");
+function st(){const a=heroBtn.getBoundingClientRect().bottom<0,b=contacts.getBoundingClientRect().top<innerHeight*.6;sticky.classList.toggle("hide",!a||b)}
+addEventListener("scroll",st,{passive:true});st();
+</script>
+</body>
+</html>
